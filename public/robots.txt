@@ -6,4 +6,4 @@ Disallow: /consumer/dashboard/
 Disallow: /franchise/dashboard/
 Disallow: /clinical/dashboard/
 
-Sitemap: https://longevityiq.vercel.app/sitemap.xml
+Sitemap: https://longevityiq.sovereignshieldtechnologies.com/sitemap.xml
